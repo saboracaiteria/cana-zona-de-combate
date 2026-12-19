@@ -58,13 +58,13 @@
         .menu-brand span { color: var(--canaa-gold); }
         .menu-season { position: relative; top: auto; right: auto; margin-top: 5px; font-family: 'Rajdhani', sans-serif; color: var(--canaa-gold); font-size: 18px; font-weight: bold; letter-spacing: 6px; text-transform: uppercase; background: rgba(0,0,0,0.6); padding: 2px 10px; }
         .menu-sidebar { position: absolute; top: 50%; right: 0; left: auto; transform: translateY(-50%); width: 320px; padding-right: 40px; z-index: 20; display: flex; flex-direction: column; gap: 8px; align-items: flex-end; pointer-events: none; transition: opacity 0.2s; }
-        .menu-btn-modern { pointer-events: auto; width: 100%; height: 40px; background: linear-gradient(90deg, rgba(20,20,20,0.6) 0%, rgba(40,40,40,0.9) 100%); border: none; border-right: 4px solid #555; color: #fff; padding: 0 20px; font-family: 'Orbitron', sans-serif; font-size: 14px; font-weight: 800; text-transform: uppercase; text-align: right; cursor: pointer; transition: all 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275); position: relative; overflow: hidden; display: flex; align-items: center; justify-content: flex-end; clip-path: polygon(20px 0, 100% 0, 100% 100%, 0% 100%); margin-left: auto; box-shadow: 5px 5px 15px rgba(0,0,0,0.3); }
-        .menu-btn-modern::before { content: ''; position: absolute; top: 0; right: 0; width: 100%; height: 100%; background: repeating-linear-gradient( 45deg, transparent, transparent 10px, rgba(255,255,255,0.03) 10px, rgba(255,255,255,0.03) 20px ); z-index: -1; }
-        .menu-btn-modern:hover { transform: translateX(-15px) scale(1.05); background: linear-gradient(90deg, rgba(255, 215, 0, 0.2) 0%, rgba(255, 215, 0, 0.8) 100%); border-right-color: #fff; color: #000; text-shadow: none; }
-        .menu-btn-modern.primary { height: 55px; background: linear-gradient(90deg, rgba(200, 150, 0, 0.8) 0%, rgba(255, 215, 0, 1) 100%); border-right: 4px solid #fff; color: #000; font-size: 18px; text-shadow: none; }
-        .menu-btn-modern.primary:hover { background: #fff; border-right-color: var(--canaa-gold); }
-        .menu-btn-modern.mp { border-right-color: #00f3ff; }
-        .menu-btn-modern.coop { border-right-color: #FF00FF; }
+        .menu-btn-modern { pointer-events: auto; width: 100%; height: 48px; background: #1f2937; border: 3px solid #111; border-radius: 6px; border-left: 6px solid var(--canaa-gold); color: #fff; padding: 0 20px; font-family: 'Orbitron', sans-serif; font-size: 14px; font-weight: 800; text-transform: uppercase; text-align: right; cursor: pointer; transition: transform 0.1s ease, background 0.1s ease; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: flex-end; margin-left: auto; box-shadow: 4px 4px 0px rgba(0,0,0,0.9); }
+        .menu-btn-modern::before { display: none; }
+        .menu-btn-modern:hover { transform: translateY(-2px); background: #374151; border-left-color: #fff; box-shadow: 6px 6px 0px rgba(0,0,0,0.9); color: var(--canaa-gold); }
+        .menu-btn-modern.primary { height: 60px; background: #d97706; border: 3px solid #78350f; border-left: 6px solid #fff; color: #fff; font-size: 18px; box-shadow: 4px 4px 0px rgba(0,0,0,0.9); }
+        .menu-btn-modern.primary:hover { background: #f59e0b; border-left-color: #fff; box-shadow: 6px 6px 0px rgba(0,0,0,0.9); }
+        .menu-btn-modern.mp { border-left-color: #00f3ff; }
+        .menu-btn-modern.coop { border-left-color: #FF00FF; }
         .btn-sub { display: block; font-size: 10px; font-family: 'Rajdhani'; font-weight: 600; opacity: 0.8; margin-top: -2px; letter-spacing: 2px; }
         .btn-content { display: flex; flex-direction: column; align-items: flex-end; }
 
@@ -72,19 +72,19 @@
         .char-name { font-family: 'Orbitron'; font-size: 42px; font-weight: 900; color: #fff; text-transform: uppercase; line-height: 0.9; text-shadow: 2px 2px 0 rgba(0,0,0,0.5); font-style: italic; }
         .char-details { font-family: 'Rajdhani'; background: var(--canaa-gold); color: #000; font-size: 14px; font-weight: 800; display: inline-block; padding: 2px 8px; margin-top: 5px; transform: skewX(-10deg); }
 
-        .menu-content { position: relative; background: #0a0a0a; padding: 15px; border: 1px solid #333; border-top: 4px solid var(--canaa-gold); text-align: center; width: 300px; max-width: 90%; z-index: 100; border-radius: 2px; max-height: 85vh; overflow-y: auto; box-shadow: 0 10px 30px rgba(0,0,0,1); }
+        .menu-content { position: relative; background: #111827; padding: 24px; border: 3px solid #374151; border-top: 6px solid var(--canaa-gold); text-align: center; width: 340px; max-width: 90%; z-index: 100; border-radius: 8px; max-height: 85vh; overflow-y: auto; box-shadow: 8px 8px 0px rgba(0,0,0,0.95); }
         #settings-view { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); box-shadow: 0 0 0 1000px rgba(0,0,0,0.85); }
         #lobby-screen, #game-over-screen, #win-screen, #level-complete-screen { top: 0 !important; left: 0 !important; transform: none !important; background-color: rgba(0, 0, 0, 0.85); }
 
         h1 { font-family: 'Orbitron', sans-serif; text-transform: uppercase; letter-spacing: 1px; color: #fff; text-shadow: 0px 0px 10px rgba(0, 243, 255, 0.8); margin-bottom: 2px; font-size: 1.0em; font-weight: 900; }
         h2 { font-family: 'Orbitron', sans-serif; color: #00f3ff; margin-bottom: 5px; font-size: 1.0em; border-bottom: 1px solid rgba(0, 243, 255, 0.3); padding-bottom: 5px; display: inline-block; }
-        
-        .menu-btn { background: linear-gradient(90deg, rgba(0, 243, 255, 0.1) 0%, rgba(0, 0, 0, 0.3) 100%); color: #00f3ff; border: 1px solid rgba(0, 243, 255, 0.2); border-left: 2px solid #00f3ff; padding: 8px; margin: 3px 0; font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 13px; cursor: pointer; width: 100%; text-transform: uppercase; letter-spacing: 0.5px; transition: all 0.2s ease; position: relative; overflow: hidden; border-radius: 3px; text-align: left; pointer-events: auto; }
-        .menu-btn:hover { background: linear-gradient(90deg, rgba(0, 243, 255, 0.3) 0%, rgba(0, 0, 0, 0.5) 100%); color: #fff; padding-left: 20px; }
-        .menu-btn.secondary { border-color: rgba(255, 255, 255, 0.2); border-left: 3px solid #aaa; color: #ccc; background: linear-gradient(90deg, rgba(255, 255, 255, 0.05) 0%, rgba(0, 0, 0, 0.3) 100%); }
-        .menu-btn.secondary:hover { background: rgba(255, 255, 255, 0.1); color: #fff; border-left-color: #fff; }
-        .menu-btn.danger { border-color: rgba(255, 50, 50, 0.3); border-left: 3px solid #ff3333; color: #ff3333; background: linear-gradient(90deg, rgba(255, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.3) 100%); }
-        .menu-btn.danger:hover { background: rgba(255, 51, 51, 0.2); color: white; }
+
+        .menu-btn { background: #1f2937; color: #00f3ff; border: 2px solid #374151; border-left: 5px solid #00f3ff; padding: 12px 14px; margin: 6px 0; font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 14px; cursor: pointer; width: 100%; text-transform: uppercase; letter-spacing: 0.8px; transition: transform 0.1s ease, background 0.1s ease; position: relative; overflow: hidden; border-radius: 6px; text-align: left; pointer-events: auto; box-shadow: 3px 3px 0px rgba(0,0,0,0.8); }
+        .menu-btn:hover { background: #374151; color: #fff; padding-left: 18px; box-shadow: 4px 4px 0px rgba(0,0,0,0.9); }
+        .menu-btn.secondary { border-color: #4b5563; border-left: 5px solid #9ca3af; color: #d1d5db; background: #1f2937; }
+        .menu-btn.secondary:hover { background: #374151; color: #fff; border-left-color: #fff; box-shadow: 4px 4px 0px rgba(0,0,0,0.9); }
+        .menu-btn.danger { border-color: #7f1d1d; border-left: 5px solid #ef4444; color: #fca5a5; background: #1f2937; }
+        .menu-btn.danger:hover { background: #7f1d1d; color: white; box-shadow: 4px 4px 0px rgba(0,0,0,0.9); }
         .menu-btn:disabled { opacity: 0.5; cursor: not-allowed; filter: grayscale(1); }
         .menu-footer { margin-top: 5px; font-size: 9px; color: rgba(255, 255, 255, 0.3); font-family: 'Rajdhani'; letter-spacing: 1px; text-transform: uppercase; border-top: 1px solid rgba(255, 255, 255, 0.05); padding-top: 5px; width: 100%; text-align: right; }
 
@@ -108,14 +108,14 @@
         #sniper-scope .dot-red { position: absolute; top: 50%; left: 50%; width: 4px; height: 4px; background: red; border-radius: 50%; transform: translate(-50%, -50%); }
         
         #hud { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; display: none; z-index: 20; }
-        .info-panel { position: absolute; top: 20px; left: 50%; transform: translateX(-50%); background: rgba(0, 0, 0, 0.8); padding: 8px 15px; border: 1px solid var(--canaa-gold); border-top: 3px solid var(--canaa-gold); color: #fff; font-family: 'Rajdhani', monospace; font-size: 16px; font-weight: bold; letter-spacing: 1px; text-transform: uppercase; text-shadow: 0 2px 5px rgba(0, 0, 0, 1); z-index: 100; }
+        .info-panel { position: absolute; top: 20px; left: 50%; transform: translateX(-50%); background: rgba(10, 15, 20, 0.85); padding: 10px 22px; border: 1px solid rgba(255, 215, 0, 0.3); border-top: 3px solid var(--canaa-gold); color: #fff; font-family: 'Rajdhani', monospace; font-size: 16px; font-weight: bold; letter-spacing: 1.5px; text-transform: uppercase; text-shadow: 0 2px 5px rgba(0, 0, 0, 1); z-index: 100; border-radius: 0 0 12px 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); backdrop-filter: blur(10px); }
         .info-panel span { color: var(--canaa-gold); }
         
         #status-bars { position: absolute; bottom: 30px; left: 50%; transform: translateX(-50%); width: 300px; display: flex; flex-direction: column; gap: 5px; z-index: 20; pointer-events: none; }
-        .bar-container { width: 100%; height: 12px; background: rgba(0,0,0,0.7); border: 1px solid #555; position: relative; transform: skewX(-15deg); overflow: hidden; }
-        .bar-fill { height: 100%; transition: width 0.2s; }
-        #hp-bar { background: linear-gradient(90deg, #990000, #ff3333); width: 100%; }
-        #armor-bar { background: linear-gradient(90deg, #004488, #0088FF); width: 0%; }
+        .bar-container { width: 100%; height: 14px; background: rgba(10, 15, 20, 0.8); border: 1px solid rgba(255, 255, 255, 0.2); position: relative; border-radius: 7px; overflow: hidden; box-shadow: inset 0 2px 5px rgba(0,0,0,0.6); backdrop-filter: blur(5px); }
+        .bar-fill { height: 100%; transition: width 0.25s cubic-bezier(0.4, 0, 0.2, 1); border-radius: 6px; }
+        #hp-bar { background: linear-gradient(90deg, #b91c1c, #ef4444); width: 100%; box-shadow: 0 0 15px rgba(239,68,68,0.6); }
+        #armor-bar { background: linear-gradient(90deg, #1d4ed8, #3b82f6); width: 0%; box-shadow: 0 0 15px rgba(59,130,246,0.6); }
         .bar-label { position: absolute; right: 305px; font-size: 10px; font-weight: 900; color: #fff; top: 0; line-height: 12px; text-align: right; width: 80px; }
 
         #level-indicator { position: absolute; top: 100px; left: 50%; transform: translateX(-50%); color: #fff; font-family: 'Orbitron', sans-serif; font-size: 48px; font-weight: 900; text-shadow: 0 0 20px rgba(255, 215, 0, 0.5); display: none; z-index: 15; letter-spacing: 8px; background: linear-gradient(90deg, transparent, rgba(0, 0, 0, 0.5), transparent); padding: 10px 50px; }
@@ -126,14 +126,16 @@
         
         #top-bar { position: absolute; top: 20px; left: 20px; display: flex; gap: 10px; z-index: 205; }
         #pause-btn { position: absolute; top: 20px; right: 20px; z-index: 150; pointer-events: auto; display: none; cursor: pointer; }
-        .icon-btn { width: 45px; height: 45px; background: rgba(0, 0, 0, 0.8); border: 1px solid var(--canaa-green); color: var(--canaa-green); clip-path: polygon(10px 0, 100% 0, 100% 100%, 0 100%, 0 10px); display: flex; justify-content: center; align-items: center; font-size: 20px; box-shadow: 0 0 5px rgba(0, 255, 65, 0.3); cursor: pointer; }
+        .icon-btn { width: 48px; height: 48px; background: rgba(10, 15, 20, 0.8); border: 1px solid rgba(0, 255, 65, 0.4); border-radius: 12px; color: var(--canaa-green); display: flex; justify-content: center; align-items: center; font-size: 20px; box-shadow: 0 5px 20px rgba(0, 255, 65, 0.25), inset 0 1px 0 rgba(255,255,255,0.15); cursor: pointer; backdrop-filter: blur(8px); transition: transform 0.2s, background 0.2s; }
+        .icon-btn:active { transform: scale(0.92); }
         
         #mobile-ui { display: none; z-index: 30; }
         #joystick-zone { position: absolute; bottom: 60px; left: 50px; width: 120px; height: 120px; background: radial-gradient(circle, rgba(255, 255, 255, 0.05) 0%, rgba(0, 0, 0, 0) 70%); border: 2px dashed rgba(0, 255, 65, 0.3); border-radius: 50%; pointer-events: auto; touch-action: none; }
         #joystick-knob { width: 50px; height: 50px; background: rgba(0, 255, 65, 0.5); border: 2px solid #fff; box-shadow: 0 0 10px var(--canaa-green); border-radius: 50%; position: absolute; top: 35px; left: 35px; }
         #aim-zone { position: absolute; top: 0; right: 0; width: 60%; height: 100%; pointer-events: auto; z-index: 5; touch-action: none; }
         
-        .action-btn { position: absolute; background: rgba(0, 0, 0, 0.6); border: 2px solid var(--canaa-gold); border-radius: 15px; color: white; display: flex; justify-content: center; align-items: center; font-weight: bold; pointer-events: auto; z-index: 150; font-family: 'Orbitron', sans-serif; text-shadow: 0 0 5px var(--canaa-gold); touch-action: none; }
+        .action-btn { position: absolute; background: rgba(15, 20, 25, 0.75); border: 2px solid var(--canaa-gold); border-radius: 20px; color: white; display: flex; justify-content: center; align-items: center; font-weight: bold; pointer-events: auto; z-index: 150; font-family: 'Orbitron', sans-serif; text-shadow: 0 0 8px var(--canaa-gold); touch-action: none; box-shadow: 0 8px 25px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.2); backdrop-filter: blur(10px); transition: transform 0.15s ease, background 0.15s ease; }
+        .action-btn:active { transform: scale(0.92); background: rgba(255, 215, 0, 0.3); }
         #fire-btn { bottom: 120px; right: 150px; width: 90px; height: 90px; background: rgba(184, 115, 51, 0.2); border-color: #ff3333; font-size: 30px; }
         #jump-btn { bottom: 40px; right: 40px; width: 70px; height: 70px; }
         #aim-btn { bottom: 220px; right: 40px; width: 60px; height: 60px; }
@@ -255,6 +257,9 @@
             <button class="menu-btn-modern" id="invite-btn" style="border-right-color: #00FF41; color: #00FF41;">
                 <div class="btn-content">INVITE SQUAD<span class="btn-sub">ONLINE</span></div>
             </button>
+            <a href="https://saboracaiteria.github.io/AI-Coding-IDE/#tagIde" target="_blank" class="menu-btn-modern" style="border-right-color: var(--canaa-gold); color: var(--canaa-gold); text-decoration: none;">
+                <div class="btn-content">CRIE SEUS JOGOS<span class="btn-sub">GRÁTIS NO IDE</span></div>
+            </a>
             <button class="menu-btn-modern secondary" id="settings-btn" style="border-right-color: #999; color: #aaa;">
                 <div class="btn-content">LOADOUT<span class="btn-sub">SETTINGS</span></div>
             </button>
