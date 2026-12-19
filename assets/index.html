@@ -1428,16 +1428,17 @@
 
         function applyGraphicsSettings(quality) {
             settings.graphics = quality;
-            if (quality === 'low') { 
-                renderer.shadowMap.enabled = false; 
-                renderer.setPixelRatio(1); 
-                scene.traverse(child => { if (child.isMesh && child.material && child.material.map) { child.material.map.generateMipmaps = false; } }); 
-                if (muzzleFlashLight) muzzleFlashLight.visible = false; 
-            } else { 
-                renderer.shadowMap.enabled = true; 
-                renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2)); 
-                scene.traverse(child => { if (child.isMesh && child.material && child.material.map) { child.material.map.generateMipmaps = true; } }); 
-                if (muzzleFlashLight) muzzleFlashLight.visible = true; 
+            const isMob = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent) || window.innerWidth < 800;
+            if (quality === 'low' || isMob) {
+                renderer.shadowMap.enabled = false;
+                renderer.setPixelRatio(1);
+                scene.traverse(child => { if (child.isMesh && child.material && child.material.map) { child.material.map.generateMipmaps = false; } });
+                if (muzzleFlashLight) muzzleFlashLight.visible = false;
+            } else {
+                renderer.shadowMap.enabled = false;
+                renderer.setPixelRatio(1.25);
+                scene.traverse(child => { if (child.isMesh && child.material && child.material.map) { child.material.map.generateMipmaps = true; } });
+                if (muzzleFlashLight) muzzleFlashLight.visible = true;
             }
         }
 
@@ -2365,12 +2366,12 @@
             sun.shadow.bias = -0.0005; 
             scene.add(sun);
             
-            renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: "high-performance" }); 
-            renderer.setSize(window.innerWidth, window.innerHeight); 
-            renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2)); 
-            renderer.shadowMap.enabled = true; 
-            renderer.shadowMap.type = THREE.PCFSoftShadowMap; 
-            renderer.outputColorSpace = THREE.SRGBColorSpace; 
+            const isMobileDevice = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent) || window.innerWidth < 800;
+            renderer = new THREE.WebGLRenderer({ antialias: !isMobileDevice, powerPreference: "high-performance" });
+            renderer.setSize(window.innerWidth, window.innerHeight);
+            renderer.setPixelRatio(Math.min(window.devicePixelRatio, isMobileDevice ? 1 : 1.5));
+            renderer.shadowMap.enabled = false;
+            renderer.outputColorSpace = THREE.SRGBColorSpace;
             document.body.appendChild(renderer.domElement); 
             
             applyGraphicsSettings('low'); 
