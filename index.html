@@ -2031,8 +2031,11 @@
             }); 
         }
 
+        const cachedCrosshair = document.getElementById('crosshair');
+        const cachedSniperScope = document.getElementById('sniper-scope');
+
         function animate() {
-            requestAnimationFrame(animate); 
+            requestAnimationFrame(animate);
             const dt = clock.getDelta();
 
             if (isPlaying && !gamePaused) {
@@ -2122,14 +2125,12 @@
                     }
                 });
 
-                const ch = document.getElementById('crosshair'); 
-                const scope = document.getElementById('sniper-scope');
-                if (isAiming && currentWeapon === 1) { 
-                    if (scope) scope.style.display = 'block'; 
-                    if (ch) ch.style.display = 'none'; 
-                } else { 
-                    if (scope) scope.style.display = 'none'; 
-                    if (ch) { ch.style.display = 'block'; ch.style.opacity = '0.9'; } 
+                if (isAiming && currentWeapon === 1) {
+                    if (cachedSniperScope) cachedSniperScope.style.display = 'block';
+                    if (cachedCrosshair) cachedCrosshair.style.display = 'none';
+                } else {
+                    if (cachedSniperScope) cachedSniperScope.style.display = 'none';
+                    if (cachedCrosshair) { cachedCrosshair.style.display = 'block'; cachedCrosshair.style.opacity = '0.9'; }
                 }
 
                 recoilAngle = THREE.MathUtils.lerp(recoilAngle, 0, 0.15); 
